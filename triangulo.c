@@ -17,6 +17,17 @@ int main()
     per = (x + y + z);
     area = sqrt(per/2 * (per/2 - x) * (per/2 - y) * (per/2 - z));
 
+    if(x == y == z){
+        printf("O Triângulo é equilátero \n");
+    }
+    else if(x == y || y == z || x == z){
+        printf("O triângulo é Isóceles \n");
+    }
+    else{
+        printf("O triângulo é Escaleno \n ");
+    }
+
+
     printf("A área do triângulo é de %.2f, e o perímetro é de %.2f", area, per);
     
     return 0;
